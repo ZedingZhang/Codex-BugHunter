@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-bughunter",
+  "version": "0.2.0",
+  "description": "分析本地代码和安全告警，排除误报，为确认的漏洞提供证据、影响评估和修复验收条件。",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Codex BugHunter",
+        "shortDescription": "分析安全漏洞、排除误报并生成报告",
+        "longDescription": "从源码、变更或已有告警出发，核对安全边界与实际生效的防护。确认的漏洞按根因生成报告，包含证据、影响、严重度和修复建议。其余线索给出排除依据或待核实条件。",
+        "category": "Security",
+        "capabilities": ["Read"],
+        "logo": "./assets/bughunter.svg",
+        "composerIcon": "./assets/bughunter.svg",
+        "defaultPrompt": [
+          "审查当前改动的安全边界，为确认的漏洞写一份维护者报告。",
+          "复核这些安全告警，逐项给出确认依据、排除理由或仍需核对的证据。"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Hunt · 漏洞分析与报告"
+  short_description: "审查本地代码与安全告警，核对防护是否生效，排除误报并生成漏洞报告"
+  default_prompt: "用 $codex-bughunter:bug-hunt 分析当前改动的安全风险，复核误报，并为已确认的漏洞写报告。"
